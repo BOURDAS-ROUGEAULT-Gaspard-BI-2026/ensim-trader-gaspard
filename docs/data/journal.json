@@ -1683,5 +1683,41 @@
    "random_buyer": 19931.77,
    "random_seller": 18005.8
   }
+ },
+ {
+  "tick": 390,
+  "date": "2026-11-28T21:04:42Z",
+  "prix": {
+   "A": 5.3968,
+   "B": 12.5694,
+   "C": 0.8246
+  },
+  "z": {
+   "A": 0.856,
+   "B": 1.454,
+   "C": -1.886
+  },
+  "decision": {
+   "A": -0.856,
+   "B": 0.0,
+   "C": 1.0
+  },
+  "raison": [
+   "A : z=+0.86 prix haut, on vend 0.856",
+   "B : z=+1.45 prix haut mais on garde le plancher de 400",
+   "C : z=-1.89 creux, on remonte vers 1200 unites, achat 1.0"
+  ],
+  "argent": 12582.88,
+  "produits": {
+   "A": 1464.7,
+   "B": 0.0,
+   "C": 953.0
+  },
+  "valeur": 21273.42,
+  "baselines": {
+   "random_trader": 19916.3,
+   "random_buyer": 19734.27,
+   "random_seller": 18005.8
+  }
  }
 ]
