@@ -2508,5 +2508,76 @@
    "random_buyer": 18239.62,
    "random_seller": 18005.8
   }
+ },
+ {
+  "tick": 413,
+  "date": "2026-12-07T14:38:00Z",
+  "prix": {
+   "A": 4.6574,
+   "B": 11.7125,
+   "C": 0.7613
+  },
+  "z": {
+   "A": -0.7,
+   "B": 0.128,
+   "C": -1.97
+  },
+  "decision": {
+   "A": 0.64,
+   "B": 0.0,
+   "C": 1.0
+  },
+  "raison": [
+   "tick non vu par le script : la d\u00e9cision pr\u00e9c\u00e9dente a \u00e9t\u00e9 r\u00e9appliqu\u00e9e (ligne simul\u00e9e)"
+  ],
+  "argent": 21024.46,
+  "produits": {
+   "A": 64.0,
+   "B": 0.0,
+   "C": 453.0
+  },
+  "valeur": 21667.4,
+  "baselines": {
+   "random_trader": null,
+   "random_buyer": null,
+   "random_seller": null
+  },
+  "simule": true
+ },
+ {
+  "tick": 414,
+  "date": "2026-12-08T03:57:20Z",
+  "prix": {
+   "A": 4.5401,
+   "B": 11.9172,
+   "C": 0.7318
+  },
+  "z": {
+   "A": -0.961,
+   "B": 0.342,
+   "C": -1.971
+  },
+  "decision": {
+   "A": 0.961,
+   "B": 0.0,
+   "C": 1.0
+  },
+  "raison": [
+   "A : z=-0.96 prix bas, on achete 0.961",
+   "B : z=+0.34 proche de la moyenne, on attend",
+   "C : z=-1.97 creux, on remonte vers 1200 unites, achat 1.0"
+  ],
+  "argent": 20660.7,
+  "produits": {
+   "A": 128.0,
+   "B": 0.0,
+   "C": 553.0
+  },
+  "valeur": 21646.52,
+  "baselines": {
+   "random_trader": 17681.53,
+   "random_buyer": 18012.07,
+   "random_seller": 18005.8
+  }
  }
 ]
