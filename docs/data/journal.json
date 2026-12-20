@@ -3659,5 +3659,41 @@
    "random_buyer": 18818.23,
    "random_seller": 18005.8
   }
+ },
+ {
+  "tick": 445,
+  "date": "2026-12-20T07:31:24Z",
+  "prix": {
+   "A": 5.4761,
+   "B": 11.6669,
+   "C": 0.7617
+  },
+  "z": {
+   "A": 1.131,
+   "B": -0.361,
+   "C": -0.302
+  },
+  "decision": {
+   "A": -1.0,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "raison": [
+   "A : z=+1.13 prix haut, on vend 1.0",
+   "B : z=-0.36 proche de la moyenne, on attend",
+   "C : z=-0.30 ca redescend, on attend le creux pour racheter"
+  ],
+  "argent": 4567.76,
+  "produits": {
+   "A": 601.0,
+   "B": 1300.0,
+   "C": 1153.0
+  },
+  "valeur": 23904.11,
+  "baselines": {
+   "random_trader": 19466.97,
+   "random_buyer": 18834.87,
+   "random_seller": 18005.8
+  }
  }
 ]
