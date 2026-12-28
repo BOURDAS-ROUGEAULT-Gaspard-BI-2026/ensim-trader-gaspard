@@ -4811,5 +4811,76 @@
    "random_buyer": 20322.46,
    "random_seller": 18005.8
   }
+ },
+ {
+  "tick": 477,
+  "date": "2026-12-28T01:53:00Z",
+  "prix": {
+   "A": 4.7827,
+   "B": 14.0457,
+   "C": 0.74
+  },
+  "z": {
+   "A": -0.44,
+   "B": 2.393,
+   "C": 1.061
+  },
+  "decision": {
+   "A": 0.786,
+   "B": 0.0,
+   "C": -1.0
+  },
+  "raison": [
+   "tick non vu par le script : la d\u00e9cision pr\u00e9c\u00e9dente a \u00e9t\u00e9 r\u00e9appliqu\u00e9e (ligne simul\u00e9e)"
+  ],
+  "argent": 13481.18,
+  "produits": {
+   "A": 1550.0,
+   "B": 400.0,
+   "C": 453.0
+  },
+  "valeur": 26847.86,
+  "baselines": {
+   "random_trader": null,
+   "random_buyer": null,
+   "random_seller": null
+  },
+  "simule": true
+ },
+ {
+  "tick": 478,
+  "date": "2026-12-28T18:27:35Z",
+  "prix": {
+   "A": 4.7854,
+   "B": 13.9886,
+   "C": 0.7163
+  },
+  "z": {
+   "A": -0.426,
+   "B": 2.244,
+   "C": 0.753
+  },
+  "decision": {
+   "A": 0.0,
+   "B": 0.0,
+   "C": -1.0
+  },
+  "raison": [
+   "A : z=-0.43 proche de la moyenne, on attend",
+   "B : z=+2.24 prix haut mais on garde le plancher de 400",
+   "C : z=+0.75 haut du cycle, on vend tout avant le pic (1.0)"
+  ],
+  "argent": 13552.8,
+  "produits": {
+   "A": 1550.0,
+   "B": 400.0,
+   "C": 353.0
+  },
+  "valeur": 26818.46,
+  "baselines": {
+   "random_trader": 18584.91,
+   "random_buyer": 20381.01,
+   "random_seller": 18005.8
+  }
  }
 ]
